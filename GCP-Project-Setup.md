@@ -1,5 +1,7 @@
 Follow these steps to create and set up your GCP project for this class. 
 
+### Create project
+
 1. Go to the [GCP Console](https://console.cloud.google.com) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding.
 
 2. Once logged in, you will see the following: Click on **Try for Free**. (GCP gives you $300 initially as a free trial, which is for your personal use. 
