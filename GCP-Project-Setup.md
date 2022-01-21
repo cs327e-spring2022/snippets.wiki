@@ -27,7 +27,7 @@ Follow these steps to create and set up your GCP project for this class.
 
 10. Enter **cs327e.spring2022@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
 
-11. Repeat steps 13 and 14 with your partner's gmail account to grant your partner access to your GCP project. 
+11. Repeat steps 9 and 10 with your partner's gmail account to grant them ownership access to your joint GCP project. 
 
 ### Create billing alert
 
