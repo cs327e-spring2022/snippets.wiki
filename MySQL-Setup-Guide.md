@@ -21,7 +21,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-spring2022/snippets/wiki/Jupyter-Setup-Guide) to set up your Jupyter notebook environment. 
 1. Once your Jupyter environment is running, click on the Jupyter Lab link for your notebook. 
 1. Inside Jupyter, open a terminal window and run the command `sudo apt-get install default-mysql-client`
-1. In your home directory, create a `.my.cnf` file with the following content: ([Reference for creating using Vim](https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file))
+1. In your home directory, create a `.my.cnf` file with the following content: 
 
 `[mysql]`<br>
 `user=root`<br>
@@ -29,6 +29,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 `host={private IP address}`<br>
 
 Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. 
+If you don't know how to use vim, refer to ([this guide](https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file)).
 
 23. From terminal, run `chmod 600 ~/.my.cnf` to secure your file. 
 24. From terminal, run `mysql` to bring up the mysql client. If you're able to connect to your instance, your environment is set up properly. You should see:<br>
