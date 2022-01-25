@@ -4,7 +4,7 @@ Follow this guide to set up your Jupyter notebook environment for this class.
 1. Type "Vertex AI" in the search bar and go to the Vertex AI page. 
 1. Click on Workbench from the left-hand menu. 
 1. You should see an Enable Notebooks API link at the top of the page. Click on it to Enable the Notebooks API.  
-1. Once the API is enabled, click on the **+ New Instance** button to create a new instance. 
+1. Once the API is enabled, click on the **+ New Notebook** button to create a new instance. 
 1. Choose **Python 3**. 
 1. On the new notebook screen, enter a name for your notebook (e.g. notebook). 
 1. For the region, choose us-central1 (Iowa). 
