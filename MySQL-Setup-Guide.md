@@ -45,4 +45,4 @@ Replace `{password}` with your actual password and `{private IP address}` with t
 
 `MySQL [(none)]> `<br>
 
-25. Once you have tested connectivity, stop both your MySQL instance and your Jupyter instance. If you forget to stop those resources, you will quickly run out of GCP credits! Please get in the habit of stopping when you're done working and restarting them when you're ready to resume. 
+25. Once you have tested connectivity, stop both your MySQL instance and your Jupyter instance. If you forget to stop those resources, you will quickly burn through your GCP credits! Please get in the habit of stopping them when you're done working and restarting them when you're ready to resume. 
