@@ -19,7 +19,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. Don't make any other changes. 
 1. Click the Create instance button to create your MySQL instance. 
 1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-spring2022/snippets/wiki/Jupyter-Setup-Guide) to set up your Jupyter notebook environment. 
-1. Once your Jupyter environment is running, click on the Jupyter Lab link for your notebook. 
+1. Once your Jupyter environment is running, click on the Jupyter Lab link for your notebook (you may need to refresh the page). 
 1. Inside Jupyter, open a terminal window and run the command `sudo apt-get install default-mysql-client`
 1. In your home directory, create a `.my.cnf` file with the following content: 
 
