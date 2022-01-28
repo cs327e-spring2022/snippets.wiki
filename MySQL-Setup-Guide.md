@@ -46,3 +46,20 @@ Replace `{password}` with your actual password and `{private IP address}` with t
 `MySQL [(none)]> `<br>
 
 25. Once you have tested connectivity, stop both your MySQL instance and your Jupyter instance. If you forget to stop those resources, you will quickly burn through your GCP credits! Please get in the habit of stopping them when you're done working and restarting them when you're ready to resume. 
+
+## Creating .my.cnf file using the VIM editor
+
+### Steps
+
+1. Create the configuration file `vi ~/.my.cnf`
+2. Enter insert mode by pressing the key I and input the following content:<br>
+`[mysql]`<br>
+`user=root`<br>
+`password=mypassword`<br>
+`host=myprivateIPaddress`<br>
+3. Save the file by pressing Esc, typing colon(:)and entering `wq` and pressing enter.
+4. From terminal, run `chmod 600 ~/.my.cnf` to secure your file.
+
+[Tutorial for using Vim](https://youtu.be/r6euRUb18ks)
+
+[Linux Commands Reference](https://www.loggly.com/wp-content/uploads/2015/05/Linux-Cheat-Sheet-Sponsored-By-Loggly.pdf)
