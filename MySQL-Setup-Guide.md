@@ -21,7 +21,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-spring2022/snippets/wiki/Jupyter-Setup-Guide) to set up your Jupyter notebook environment. 
 1. Once your Jupyter environment is running, click on the Jupyter Lab link for your notebook (you may need to refresh the page). 
 1. Inside Jupyter, open a terminal window and run the command `sudo apt-get install default-mysql-client`
-1. In your home directory, create a `.my.cnf` file (refer the VIM guide for creating a file at bottom of the guide if need be) with the following content: 
+1. In your home directory, create a `.my.cnf` file with the following content: 
 
 `[mysql]`<br>
 `user=root`<br>
@@ -46,18 +46,3 @@ Replace `{password}` with your actual password and `{private IP address}` with t
 `MySQL [(none)]> `<br>
 
 25. Once you have tested connectivity, stop both your MySQL instance and your Jupyter instance. If you forget to stop those resources, you will quickly burn through your GCP credits! Please get in the habit of stopping them when you're done working and restarting them when you're ready to resume. 
-
-## Creating .my.cnf file using the VIM editor
-
-1. Create the configuration file `vi ~/.my.cnf`
-2. Enter insert mode by pressing the key `I` and input the following content:<br>
-`[mysql]`<br>
-`user=root`<br>
-`password=mypassword`<br>
-`host=myprivateIPaddress`<br>
-3. Save the file by pressing Esc, typing colon(:)and entering `wq` and pressing enter.
-4. From terminal, run `chmod 600 ~/.my.cnf` to secure your file.
-
-[Tutorial for using Vim](https://youtu.be/r6euRUb18ks)
-
-[Linux Commands Reference](https://www.loggly.com/wp-content/uploads/2015/05/Linux-Cheat-Sheet-Sponsored-By-Loggly.pdf)
