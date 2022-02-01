@@ -13,7 +13,13 @@ Follow this guide to set up your Postgres environment for this class.
 1. Don't make any other changes. 
 1. Click the Create button to create your Postgres instance. 
 1. While your instance is coming up, go to Vertex AI and start up your Jupyter notebook instance. 
-1. In your notebook, open a terminal window and run `sudo apt-get install postgresql-client` to install the Postgres client libraries. 
+1. In your notebook, open a terminal window and run the following commands:
+1. `sudo apt update`
+1. `sudo apt -y install gnupg2`
+1. `wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
+1. `echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list`
+1. `sudo apt update`
+1. `sudo apt -y install postgresql-client-13`
 1. Create a `.bash_profile` file on Jupyter Notebook ([similar to creating the cnf file](https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file)) with the following lines:
 
 `export PGDATABASE=postgres`<br>
@@ -25,12 +31,10 @@ Follow this guide to set up your Postgres environment for this class.
 16. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
 17. Run `psql` to bring up the postgres client. If your output looks like this, your Postgres setup is complete. 
 
-`jupyter@notebook:~$ psql`<br>
-`psql (11.14 (Debian 11.14-0+deb10u1), server 13.4)`<br>
-`WARNING: psql major version 11, server major version 13.`<br>
-         `Some psql features might not work.`<br>
-`SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)`<br>
-`Type "help" for help.`<br><br>
+`jupyter@python:~$ psql`<br>
+`psql (13.5 (Debian 13.5-1.pgdg100+1), server 13.4)`<br>
+`SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)`<br><br>
+`Type "help" for help.`
 
 `postgres=>`<br>
 
