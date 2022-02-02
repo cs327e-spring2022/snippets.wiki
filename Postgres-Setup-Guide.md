@@ -5,7 +5,8 @@ Follow this guide to set up your Postgres environment for this class.
 1. From the create an instance screen, click on **Choose PostgreSQL**. 
 1. Name your Postgres instance. For example, pg. 
 1. Set a root password. Make sure you remember it!
-1. For region, choose us-central1 (Iowa) and Zone, Any. 
+1. For region, choose us-central1 (Iowa).
+1. For Zone Availability, click Single and keep the primary zone as Any. 
 1. For database version, select **PostgreSQL 13**. 
 1. Click on Configuration options
 1. Expand the Connectivity option and **uncheck Public IP** and **check Private IP**. 
