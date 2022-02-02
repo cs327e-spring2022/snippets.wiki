@@ -17,7 +17,7 @@ Follow this guide to set up your Postgres environment for this class.
 1. `sudo apt update`
 1. `sudo apt -y install gnupg2`
 1. `wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
-1. `echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list`
+1. `echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -cs)-pgdg main" |sudo tee /etc/apt/sources.list.d/pgdg.list`
 1. `sudo apt update`
 1. `sudo apt -y install postgresql-client-13`
 1. Create a `.bash_profile` file on Jupyter Notebook ([similar to creating the cnf file](https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file)) with the following lines:
