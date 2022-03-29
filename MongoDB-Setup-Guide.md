@@ -6,7 +6,7 @@ Follow this guide to set up your MongoDB environment for this class.
 4. `sudo apt-get update`<br>
 5. `sudo apt-get install -y mongodb-org`<br>
 
-Note: #3 == a single command (i.e. `/etc/apt/sources.list.d/mongodb-org-5.0.list` is a parameter to `tee`). <br>
+Note: #3 is one command (i.e. `/etc/apt/sources.list.d/mongodb-org-5.0.list` is a parameter to `tee`). <br>
 
 Start up MongoDB (mongod service):<br>
 6. `sudo systemctl start mongod`<br>
