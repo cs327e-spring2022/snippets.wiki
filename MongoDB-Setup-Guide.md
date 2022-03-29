@@ -32,3 +32,6 @@ Run the following commands in the mongo shell:<br>
 12. `db.mycoll.insertOne({ x: 1, y: 2, z: "hi" })`<br>
 13. `show collections`<br>
 14. `db.mycoll.find()`<br>
+15. `exit`
+
+You are done! Don't forget to stop your JupyterLab instance. 
