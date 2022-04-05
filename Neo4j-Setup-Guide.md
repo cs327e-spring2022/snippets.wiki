@@ -136,4 +136,4 @@ If you get any errors, stop and debug.
 
 ![](https://github.com/cs327e-spring2021/snippets/blob/main/neo4browser.png)
 
-**Very important:** each time you restart your Jupyter notebook instance, you'll also need to restart Neo4j using the command `neo4j console` and optionally create an SSH tunnel using the `gcloud compute ssh` command if you want to use the GUI.  
+**Very important:** each time you restart your Jupyter notebook instance, you'll also need to start up Neo4j using the `neo4j console` command and optionally create an SSH tunnel using the `gcloud compute ssh` command if you want to use the Neo4j GUI.  
