@@ -11,10 +11,11 @@ Follow this guide to set up your Neo4j environment for this class.
 `java -version`
 
 Expected output: <br>
-`(base) jupyter@notebook:~$ java -version`<br>
-`openjdk version "11.0.12" 2021-07-20`<br>
-`OpenJDK Runtime Environment (build 11.0.12+7-post-Debian-2deb10u1)`<br>
-`OpenJDK 64-Bit Server VM (build 11.0.12+7-post-Debian-2deb10u1, mixed mode, sharing)`<br>
+`(base) jupyter@python:~$ java -version` <br>
+`openjdk version "11.0.14" 2022-01-18` <br>
+`OpenJDK Runtime Environment (build 11.0.14+9-post-Debian-1deb10u1)` <br>
+`OpenJDK 64-Bit Server VM (build 11.0.14+9-post-Debian-1deb10u1, mixed mode, sharing)` <br>
+`(base) jupyter@python:~$` <br>
 
 3. Get Neo4j binaries: <br>
 `gsutil cp gs://cs327e-open-access/neo4j-community-4.3.3-unix.tar .`<br>
