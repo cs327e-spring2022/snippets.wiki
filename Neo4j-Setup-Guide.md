@@ -1,8 +1,8 @@
 Follow this guide to set up your Neo4j environment for this class. 
 
-**Run these commands on your Jupyter notebook instance:**
+**Run these commands on your JupyterLab notebook instance:**
 
-1. Start up your Jupyter notebook instance and open a terminal window. Run the following commands in the terminal:
+1. Start up your JupyterLab instance and open a terminal window. Run the following commands in the terminal:
 
 2. Install OpenJDK: <br>
 `echo 'deb http://ftp.debian.org/debian stretch-backports main' | sudo tee /etc/apt/sources.list.d/stretch-backports.list` <br>
@@ -87,22 +87,22 @@ _The following section is **optional**. If you want to graphically visualize you
 - Set these 3 environment variables:<br>
   `export PROJECT_ID={your_project_id}` (e.g. cs327e-fa2021)<br>
    `export ZONE={your_zone}` (e.g. us-central1-a)<br>
-  ` export INSTANCE_NAME=<your_jupyter_instance>` (e.g. notebook)<br>
+  ` export JUPYTERLAB=<your_jupyterlab_instance>` (e.g. notebook)<br>
 
 Note: The `export` command won't work on Windows. On Windows, you'll need to use `setx` instead: <br>
 
 `setx PROJECT_ID "{your_project_id}"` <br>
 `setx ZONE "{your_zone}"` <br>
-`setx INSTANCE_NAME "{your_jupyter_instance}"` <br> 
+`setx JUPYTERLAB "{your_jupyter_instance}"` <br> 
 
 - Set up SSH tunnel: <br>
-`gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 7474:localhost:7474 -L 7687:localhost:7687 ` <br>
+`gcloud compute ssh --project $PROJECT_ID --zone $ZONE $JUPYTERLAB -- -L 7474:localhost:7474 -L 7687:localhost:7687 ` <br>
 
 Expected output:<br>
 `$ export PROJECT_ID=cs327e-fa2021` <br>
 `$ export ZONE=us-central1-a` <br>
-`$ INSTANCE_NAME=notebook` <br>
-`$ gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 7474:localhost:7474 -L 7687:localhost:7687` <br>
+`$ export JUPYTERLAB=notebook` <br>
+`$ gcloud compute ssh --project $PROJECT_ID --zone $ZONE $JUPYTERLAB -- -L 7474:localhost:7474 -L 7687:localhost:7687` <br>
 `Updating project ssh metadata...⠹Updated [https://www.googleapis.com/compute/v1/projects/cs327e-fa2021]. ` <br>                
 `Updating project ssh metadata...done. ` <br>                                                                                   
 `Waiting for SSH key to propagate.` <br>
