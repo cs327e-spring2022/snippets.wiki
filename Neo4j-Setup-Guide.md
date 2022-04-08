@@ -27,7 +27,7 @@ Expected output: <br>
 
 5. Run `source .bash_profile` to reload your PATH. <br>
 
-6. Start Neo4j:<br>
+6. Start the Neo4j instance:<br>
 `neo4j console`<br>
 
 Expected output: <br>
