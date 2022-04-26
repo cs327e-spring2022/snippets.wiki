@@ -60,9 +60,7 @@ Expected output:<br>
 
 Expected output:<br>
 `(base) jupyter@notebook:~$ psql`<br>
-`psql (11.14 (Debian 11.14-0+deb10u1), server 13.5 (Debian 13.5-1.pgdg100+1))`<br>
-`WARNING: psql major version 11, server major version 13.`<br>
-         `Some psql features might not work.`<br>
+`psql (13.5 (Debian 13.5-1.pgdg100+1), server 13.5 (Debian 13.5-1.pgdg100+1))`<br>
 `SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)`<br>
 `Type "help" for help.`<br>
 
