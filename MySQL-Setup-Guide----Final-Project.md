@@ -63,9 +63,9 @@ Expected output:<br>
 
 1. Close your ssh window and go back to the GCP console.
 1. In the VM instances screen, copy the internal IP address of your VM instance. 
-1. Start up your Jupyter notebook instance and open a terminal window
+1. Start up your JupyterLab instance and open a terminal window
 1. Open the .my.cnf file and edit the host entry by replacing the IP address with the IP address of your VM and update the password to the one you set in your ssh session.
-1. Run `mysql` in the terminal to connect to your MySQL instance from your Jupyter notebook.
+1. Run `mysql` in the terminal to connect to your MySQL instance from your JupyterLab notebook.
 
 Expected output:<br>
 `(base) jupyter@notebook:~$ mysql`<br>
@@ -79,5 +79,5 @@ Expected output:<br>
 
 `MySQL [(none)]> `<br>
 
-Your setup is complete. Remember to stop both your MySQL instance and Jupyter notebook instance when they are not in use.  
+Your setup is complete. Remember to stop both your MySQL VM and JupyterLab instance when you are done with this setup.  
  
