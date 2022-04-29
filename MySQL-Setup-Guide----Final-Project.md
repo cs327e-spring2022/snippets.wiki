@@ -22,7 +22,7 @@ Follow this guide to set up your MySQL 8.0 environment for the Final Project of 
 1.  choose ok to accept the default MySQL components and product.
 1. `sudo apt update`
 1. `sudo apt -y install mysql-server` and enter a root password of your choice when prompted. 
-1.  When prompted, select ok to configure the mysql-community-server. 
+1.  If prompted, select ok to configure the mysql-community-server. 
 1.  When promoted, select _Use Legacy Authentication Mode_. 
 1.  Run `sudo systemctl status mysql` to verify your installation. 
 
