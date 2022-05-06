@@ -12,6 +12,7 @@ Follow this guide to request the necessary quota increases for your GCP Project.
 <img src="https://github.com/cs327e-fall2021/snippets/blob/main/cpus_quota_increase.png" alt="drawing" width="600"/>
 
 <br>
+<br>
 
 **C2 CPU Quota Increase Request:<br>**
 
