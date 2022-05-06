@@ -27,4 +27,4 @@ Follow this guide to request the necessary quota increases for your GCP Project.
 
 <br>
 
-Wait a few minutes and check your email. You should receive some emails stating that you've been approved for the quota increases. This can take up to 15 minutes. If you do not receive the approval emails within an hour, please contact the instructors. 
+Wait a few minutes and check your email. You should receive some automated emails from the Google Cloud Platform Support team confirming that your quota requests and approving your quota increases. This can take anywhere from 2 minutes to 15 minutes. If you do not receive the approval emails within 30 minutes, reach out to the instructors. 
